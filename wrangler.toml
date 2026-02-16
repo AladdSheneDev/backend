@@ -1,0 +1,11 @@
+name = "murtara-backend"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[vars]
+# Optional: your frontend URL for CORS in local/separate-domain setups.
+CORS_ORIGIN = "https://aladdinshenewa.online"
+
+# Optional: add your frontend domain to harden auth checks.
+# Example: CLERK_AUTHORIZED_PARTIES = "https://aladdinshenewa.online,https://www.aladdinshenewa.online"
+CLERK_AUTHORIZED_PARTIES = "https://aladdinshenewa.online,https://www.aladdinshenewa.online"
