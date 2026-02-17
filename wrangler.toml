@@ -9,3 +9,6 @@ CORS_ORIGIN = "https://aladdinshenewa.online"
 # Optional: add your frontend domain to harden auth checks.
 # Example: CLERK_AUTHORIZED_PARTIES = "https://aladdinshenewa.online,https://www.aladdinshenewa.online"
 CLERK_AUTHORIZED_PARTIES = "https://aladdinshenewa.online,https://www.aladdinshenewa.online"
+
+# Comma-separated admin emails. Only admins can access /api/admin/*.
+ADMIN_EMAILS = "aladdinshenewa@outlook.com"

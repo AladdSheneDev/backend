@@ -3,6 +3,14 @@
 ## Endpoints
 - `GET /api/health` - public health check
 - `GET /api/me` - requires a valid Clerk-authenticated session
+- `GET /api/admin/users` - admin-only user list
+- `POST /api/admin/users/:userId/disable` - admin-only disable user
+- `POST /api/admin/users/:userId/enable` - admin-only enable user
+
+## Access control
+- Admin users are matched by email from `ADMIN_EMAILS` in `wrangler.toml`.
+- If `ADMIN_EMAILS` is empty, fallback admin is `aladdinshenewa@outlook.com`.
+- Non-admin disabled users are blocked from backend access.
 
 ## Local dev
 ```bash
