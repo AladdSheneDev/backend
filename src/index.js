@@ -68,7 +68,7 @@ export default {
       if (!session.isAdmin) {
         return json({ error: "Admin access required." }, 403, request, env);
       }
-
+  
       const userId = decodeURIComponent(encodedUserId);
       const targetUser = await session.clerkClient.users.getUser(userId);
       const targetEmail = getPrimaryEmail(targetUser) || "";
